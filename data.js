@@ -192,17 +192,17 @@ const data_swords = {
 
 const data_quests = [
   // SEA 3
-  { sea: "SEA 3", name: "Lore Puzzle First", desc: "Pegar as pedras", icon: "🪨", exp: "4.400" },
+  { sea: "SEA 3", name: "Lore Puzzle First", desc: "Pegar as pedras", icon: "🪨", exp: "4.585" },
   { sea: "SEA 3", name: "Lore Kraken Codex Easy", desc: "Fazer o codex da alga verde e falar com Fallen Dark Heroik", icon: "🟢", exp: "4.476" },
-  { sea: "SEA 3", name: "Lore Kraken Codex Medium", desc: "Fazer o codex da alga amarela e falar com Moon Savior Bright", icon: "🟡", exp: "3.000" },
-  { sea: "SEA 3", name: "Lore Kraken Codex Hard", desc: "Fazer o codex da alga vermelha e falar com Fearful Moon Night", icon: "🔴", exp: "4.400" },
-  { sea: "SEA 3", name: "Lore The Depth", desc: "Mergulhador Profundo (12)", icon: "🌊", exp: "7.400" },
+  { sea: "SEA 3", name: "Lore Kraken Codex Medium", desc: "Fazer o codex da alga amarela e falar com Moon Savior Bright", icon: "🟡", exp: "8.500" },
+  { sea: "SEA 3", name: "Lore Kraken Codex Hard", desc: "Fazer o codex da alga vermelha e falar com Fearful Moon Night", icon: "🔴", exp: "4.476" },
+  { sea: "SEA 3", name: "Lore The Depth", desc: "Mergulhador Profundo (12)", icon: "🌊", exp: "7.476" },
   { sea: "SEA 3", name: "Lore Lost Fugitive", desc: "Matar Fugitivo (3)", icon: "🏃", exp: "7.476" },
   { sea: "SEA 3", name: "Lore The Bubble One", desc: "Pegar Hide (6)", icon: "🫧", exp: "8.100" },
   { sea: "SEA 3", name: "Lore Until Pond", desc: "Matar Gladiador do Oceano (8)", icon: "⚔️", exp: "8.300"},
-  { sea: "SEA 3", name: "Lore The Pillar", desc: "Investigar o Pillar (1)", icon: "🗿", exp: "4.400" },
-  { sea: "SEA 3", name: "Lore Mossy Must Gone", desc: "Remove Mosses (6)", icon: "🌿", exp: "5.400" },
-  { sea: "SEA 3", name: "Lore Into the Bubble-Verse", desc: "Matar Gorila Cyborg (3)", icon: "🦍", exp: "6.400" },
+  { sea: "SEA 3", name: "Lore The Pillar", desc: "Investigar o Pillar (1)", icon: "🗿", exp: "4.476" },
+  { sea: "SEA 3", name: "Lore Mossy Must Gone", desc: "Remove Mosses (6)", icon: "🌿", exp: "5.476" },
+  { sea: "SEA 3", name: "Lore Into the Bubble-Verse", desc: "Matar Gorila Cyborg (3)", icon: "🦍", exp: "6.476" },
 
   // SEA 2
   { sea: "SEA 2", name: "Braveman", desc: "Levar 3 caixas para o CivilianPort", icon: "📦", exp: "12.878" },
@@ -212,15 +212,15 @@ const data_quests = [
   { sea: "SEA 2", name: "Daily QuestLvl3800", desc: "Pegar o Ancient Book", icon: "📘", exp: "10.257" },
   { sea: "SEA 2", name: "Daily QuestLevl3500", desc: "Matar o Hefty (3)", icon: "💥", exp: "14.901" },
   { sea: "SEA 2", name: "Lore Sea Creature", desc: "Matar sea (12)", icon: "🐉", exp: "3.000" },
-  { sea: "SEA 2", name: "Lore Bone Hunter", desc: "Pegar os ossos (6)", icon: "🦴", exp: "" },
+  { sea: "SEA 2", name: "Lore Bone Hunter", desc: "Pegar os ossos (6)", icon: "🦴", exp: "7.476" },
   { sea: "SEA 2", name: "Lore Sea Sick", desc: "Andar ao contrário até os pontos", icon: "🧭", exp: "1.000" },
   { sea: "SEA 2", name: "Lore Sea Diving", desc: "Andar até os pontos na água", icon: "🤿", exp: "4.476" },
   { sea: "SEA 2", name: "Lore Sea Madness", desc: "Procurar a moeda Precious", icon: "🪙", exp: "3.000" },
 
   // SEA 1
-  { sea: "SEA 1", name: "Daily QuestLvl0", desc: "Matar Soldados (20)", icon: "🛡️", exp: "789" },
-  { sea: "SEA 1", name: "Daily QuestLvl50", desc: "Navegue até 3 áreas no mar", icon: "⚓", exp: "750" },
+  { sea: "SEA 1", name: "Lore Venturer", desc: "Navegue até 3 áreas no mar", icon: "⚓", exp: "789" },
+  { sea: "SEA 1", name: "Daily QuestLvl0", desc: "Matar Soldados (20)", icon: "🛡️", exp: "750" },
   { sea: "SEA 1", name: "Daily QuestLvl500", desc: "Matar Rei Neve (4)", icon: "❄️", exp: "1.732" },
-  { sea: "SEA 1", name: "Daily QuestLvl5", desc: "Falar com Idoso (Civillian Old)", icon: "👴", exp: "2.000" },
+  { sea: "SEA 1", name: "Daily QuestLvl5", desc: "Falar com Idoso (Civillian Old)", icon: "👴", exp: "1.233" },
   { sea: "SEA 1", name: "Daily QuestLvl2000", desc: "Matar Soldado Pescador (10)", icon: "🎣", exp: "7.146" }
 ];
