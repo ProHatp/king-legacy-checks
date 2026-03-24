@@ -1,38 +1,33 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Coleção King Legacy</title>
-
-<link rel="stylesheet" href="./assets/css/style.css">
-
-<script src="data.js"></script>
-</head>
-
-<body>
-
-<nav>
-<a href="index.html" class="active">🧢 Acessórios</a>
-<a href="weapons.html">⚔️ Espadas</a>
-<!-- <a href="fruits.html">🍎 Frutas</a> -->
-<a href="quests.html">📜 Quests</a>
-</nav>
-
-<div class="header_distance"></div>
-
-<div class="grid" id="items"></div>
-
-<div class="counter" id="counter"></div>
-
-
-<footer></footer>
-
-<script src="js/script.js"></script>
-
-<script> renderItems(data_items, "king_accessories") </script>
-
-</body>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coleção King Legacy</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <script src="data.js"></script>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html" class="active">🧢 Acessórios</a>
+      <a href="swords.html">⚔️ Espadas</a>
+      <!-- <a href="fruits.html">🍎 Frutas</a> -->
+      <a href="quests.html">📜 Quests</a>
+    </nav>
+    <div class="header_distance"></div>
+    <h2>🟦 Itens Comuns</h2>
+    <div class="grid" id="common"></div>
+    <h2>🟩 Itens Incomuns</h2>
+    <div class="grid" id="uncommon"></div>
+    <h2>🟪 Itens Raros</h2>
+    <div class="grid" id="rare"></div>
+    <h2>🟨 Itens Lendários</h2>
+    <div class="grid" id="legendary"></div>
+    <h2>🟥 Itens Míticos</h2>
+    <div class="grid" id="mythical"></div>
+    <div class="counter" id="counter">Carregando progresso...</div>
+    <footer></footer>
+    <script src="js/script.js"></script>
+    <script>renderItems(data_items);</script>
+  </body>
 </html>

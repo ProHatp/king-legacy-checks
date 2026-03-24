@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coleção King Legacy</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <script src="data.js"></script>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">🧢 Acessórios</a>
+      <a href="swords.html" class="active">⚔️ Espadas</a>
+      <!-- <a href="fruits.html">🍎 Frutas</a> -->
+      <a href="quests.html">📜 Quests</a>
+    </nav>
+    <div class="header_distance"></div>
+    <h2>🟦 Espadas Comuns</h2>
+    <div class="grid" id="common"></div>
+    <h2>🟩 Espadas Incomuns</h2>
+    <div class="grid" id="uncommon"></div>
+    <h2>🟪 Espadas Raras</h2>
+    <div class="grid" id="rare"></div>
+    <h2>🟨 Espadas Lendárias</h2>
+    <div class="grid" id="legendary"></div>
+    <h2>🟥 Espadas Míticas</h2>
+    <div class="grid" id="mythical"></div>
+    <div class="counter" id="counter">Carregando progresso...</div>
+    <footer></footer>
+    <script src="js/script.js"></script>
+    <script>renderItems(data_swords);</script>
+  </body>
+</html>
