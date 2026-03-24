@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>King Legacy Quest Tracker</title>
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/quests.css">
+
+  <script src="data.js"></script>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">🧢 Acessórios</a>
+    <a href="weapons.html">⚔️ Espadas</a>
+    <!-- <a href="fruits.html">🍎 Frutas</a> -->
+    <a href="quests.html" class="active">📜 Quests</a>
+  </nav>
+
+  <div class="header_distance"></div>
+
+  <main class="quest-page">
+
+    <section class="quest-hero">
+      <div class="quest-hero-left">
+        <div class="hero-badge">KING LEGACY</div>
+        <h1>Daily Quest Tracker</h1>
+        <p>
+          Controle suas daily quests com cooldown de <strong>20 horas</strong>,
+          timer em tempo real e progresso por SEA.
+        </p>
+      </div>
+
+      <div class="quest-hero-right">
+        <div class="hero-stat-card">
+          <span class="hero-stat-label">Disponíveis</span>
+          <strong id="heroReadyCount">0</strong>
+        </div>
+
+        <div class="hero-stat-card">
+          <span class="hero-stat-label">Em Cooldown</span>
+          <strong id="heroCooldownCount">0</strong>
+        </div>
+
+        <div class="hero-stat-card">
+          <span class="hero-stat-label">Total</span>
+          <strong id="heroTotalCount">0</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="quest-toolbar">
+      <div class="toolbar-left">
+        <select id="seaFilter">
+          <option value="ALL">Todas as SEAs</option>
+          <option value="SEA 1">SEA 1</option>
+          <option value="SEA 2">SEA 2</option>
+          <option value="SEA 3">SEA 3</option>
+        </select>
+
+        <input type="text" id="searchQuest" placeholder="Buscar quest...">
+      </div>
+
+      <div class="toolbar-right">
+        <button id="btnEnableNotify" class="btn btn-green">Ativar Notificações</button>
+        <button id="btnResetAll" class="btn btn-red">Resetar Tudo</button>
+      </div>
+    </section>
+
+    <section class="quest-summary">
+      <div class="summary-top">
+        <div>
+          <strong>Progresso Geral</strong>
+          <span id="progressText">0/0 disponíveis</span>
+        </div>
+        <div>
+          <strong>Última atualização:</strong>
+          <span id="lastUpdateText">--:--:--</span>
+        </div>
+      </div>
+
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+    </section>
+
+    <section id="seaStats" class="sea-stats"></section>
+
+    <section id="questsContainer" class="quests-wrapper"></section>
+
+  </main>
+
+  <footer></footer>
+
+  <script src="./js/quests.js"></script>
+  <script>
+    renderQuestsInsana(data_quests, "king_dailyquests");
+  </script>
+</body>
+</html>

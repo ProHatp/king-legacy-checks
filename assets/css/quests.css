@@ -1,0 +1,489 @@
+.quest-page{
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  padding-bottom: 140px;
+}
+
+.quest-hero{
+  display:grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap:18px;
+  margin-bottom:20px;
+}
+
+.quest-hero-left,
+.quest-hero-right,
+.quest-toolbar,
+.quest-summary,
+.sea-stat-card,
+.sea-block,
+.quest-card{
+  background: linear-gradient(180deg, rgba(18,18,18,.95), rgba(10,10,10,.95));
+  border:1px solid rgba(0,255,136,.18);
+  box-shadow: 0 0 20px rgba(0,255,136,.08);
+  border-radius:18px;
+}
+
+.quest-hero-left{
+  padding:24px;
+  position:relative;
+  overflow:hidden;
+}
+
+.quest-hero-left::before{
+  content:"";
+  position:absolute;
+  inset:-50% auto auto 60%;
+  width:260px;
+  height:260px;
+  background: radial-gradient(circle, rgba(0,255,136,.16), transparent 70%);
+  pointer-events:none;
+}
+
+.hero-badge{
+  display:inline-block;
+  font-size:12px;
+  letter-spacing:1px;
+  padding:6px 10px;
+  border-radius:999px;
+  border:1px solid rgba(0,255,136,.35);
+  color:#00ff88;
+  background:rgba(0,255,136,.08);
+  margin-bottom:12px;
+}
+
+.quest-hero-left h1{
+  margin:0;
+  font-size:34px;
+  line-height:1.1;
+  color:#fff;
+}
+
+.quest-hero-left p{
+  margin:14px 0 0;
+  color:#b9c7c0;
+  font-size:15px;
+  max-width:700px;
+}
+
+.quest-hero-right{
+  padding:18px;
+  display:grid;
+  grid-template-columns: repeat(3,1fr);
+  gap:12px;
+  align-content:center;
+}
+
+.hero-stat-card{
+  background:#101010;
+  border:1px solid rgba(255,255,255,.06);
+  border-radius:14px;
+  padding:18px 14px;
+  text-align:center;
+}
+
+.hero-stat-label{
+  display:block;
+  color:#9db0a6;
+  font-size:12px;
+  margin-bottom:8px;
+}
+
+.hero-stat-card strong{
+  font-size:28px;
+  color:#fff;
+}
+
+.quest-toolbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:14px;
+  padding:16px;
+  margin-bottom:18px;
+  flex-wrap:wrap;
+}
+
+.toolbar-left,
+.toolbar-right{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  align-items:center;
+}
+
+#seaFilter,
+#searchQuest{
+  background:#0f1110;
+  color:#fff;
+  border:1px solid rgba(0,255,136,.2);
+  border-radius:12px;
+  padding:12px 14px;
+  font-size:14px;
+  outline:none;
+}
+
+#seaFilter{
+  min-width:160px;
+}
+
+#searchQuest{
+  min-width:260px;
+}
+
+#seaFilter:focus,
+#searchQuest:focus{
+  border-color:#00ff88;
+  box-shadow:0 0 0 3px rgba(0,255,136,.12);
+}
+
+.btn{
+  border:none;
+  border-radius:12px;
+  padding:12px 16px;
+  font-weight:700;
+  cursor:pointer;
+  transition:.2s ease;
+}
+
+.btn:hover{
+  transform:translateY(-1px);
+}
+
+.btn-green{
+  background:linear-gradient(135deg,#00ff88,#00d96f);
+  color:#052411;
+}
+
+.btn-red{
+  background:linear-gradient(135deg,#ff4f4f,#d93838);
+  color:#fff;
+}
+
+.quest-summary{
+  padding:16px;
+  margin-bottom:18px;
+}
+
+.summary-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:12px;
+  color:#d9e4de;
+}
+
+.summary-top span{
+  color:#9db0a6;
+  margin-left:6px;
+}
+
+.progress-bar{
+  height:16px;
+  background:#121413;
+  border-radius:999px;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.05);
+}
+
+#progressFill{
+  height:100%;
+  width:0%;
+  background:linear-gradient(90deg,#00ff88,#00e5ff);
+  box-shadow:0 0 18px rgba(0,255,136,.4);
+  transition:width .35s ease;
+}
+
+.sea-stats{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+  margin-bottom:18px;
+}
+
+.sea-stat-card{
+  padding:16px;
+}
+
+.sea-stat-card h3{
+  margin:0 0 8px;
+  color:#fff;
+  font-size:18px;
+}
+
+.sea-stat-card p{
+  margin:4px 0;
+  color:#9db0a6;
+  font-size:14px;
+}
+
+.quests-wrapper{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.sea-block{
+  padding:16px;
+}
+
+.sea-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  margin-bottom:14px;
+  flex-wrap:wrap;
+}
+
+.sea-title{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.sea-title h2{
+  margin:0;
+  font-size:22px;
+  color:#fff;
+}
+
+.sea-pill{
+  padding:6px 10px;
+  border-radius:999px;
+  font-size:12px;
+  font-weight:700;
+  color:#062d18;
+  background:#00ff88;
+}
+
+.sea-subinfo{
+  color:#9db0a6;
+  font-size:14px;
+}
+
+.quest-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
+  gap:14px;
+}
+
+.quest-card{
+  padding:16px;
+  position:relative;
+  overflow:hidden;
+  transition:all .25s ease;
+  cursor:pointer;
+  border:1px solid rgba(255,255,255,.06);
+}
+
+.quest-card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 10px 30px rgba(0,0,0,.28), 0 0 18px rgba(0,255,136,.12);
+}
+
+.quest-card.ready{
+  border-color:rgba(0,255,136,.55);
+  box-shadow:0 0 18px rgba(0,255,136,.14);
+}
+
+.quest-card.cooldown{
+  border-color:rgba(255,170,0,.4);
+}
+
+.quest-card.ready::before,
+.quest-card.cooldown::before{
+  content:"";
+  position:absolute;
+  top:-40px;
+  right:-40px;
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  pointer-events:none;
+}
+
+.quest-card.ready::before{
+  background:radial-gradient(circle, rgba(0,255,136,.16), transparent 68%);
+}
+
+.quest-card.cooldown::before{
+  background:radial-gradient(circle, rgba(255,170,0,.13), transparent 68%);
+}
+
+.quest-card-top{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:12px;
+}
+
+.quest-icon{
+  width:48px;
+  height:48px;
+  border-radius:14px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:24px;
+  background:#111;
+  border:1px solid rgba(255,255,255,.06);
+  flex-shrink:0;
+}
+
+.quest-status-badge{
+  font-size:11px;
+  font-weight:800;
+  border-radius:999px;
+  padding:6px 10px;
+  white-space:nowrap;
+}
+
+.badge-ready{
+  color:#052c16;
+  background:#00ff88;
+}
+
+.badge-cooldown{
+  color:#2a1d00;
+  background:#ffaa00;
+}
+
+.quest-name{
+  font-size:16px;
+  font-weight:700;
+  color:#fff;
+  margin:0 0 6px;
+}
+
+.quest-desc{
+  color:#9db0a6;
+  font-size:13px;
+  line-height:1.5;
+  min-height:38px;
+}
+
+.quest-meta{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:8px;
+  margin-top:12px;
+}
+
+.quest-meta-item{
+  background:#101111;
+  border:1px solid rgba(255,255,255,.04);
+  border-radius:12px;
+  padding:10px 12px;
+}
+
+.quest-meta-label{
+  display:block;
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:.6px;
+  color:#7f9288;
+  margin-bottom:4px;
+}
+
+.quest-meta-value{
+  display:block;
+  font-size:14px;
+  color:#fff;
+  word-break:break-word;
+}
+
+.quest-actions{
+  display:flex;
+  gap:10px;
+  margin-top:14px;
+  flex-wrap:wrap;
+}
+
+.quest-action-btn{
+  flex:1;
+  min-width:120px;
+  border:none;
+  border-radius:12px;
+  padding:10px 12px;
+  cursor:pointer;
+  font-weight:700;
+  transition:.2s;
+}
+
+.quest-action-btn:hover{
+  transform:translateY(-1px);
+}
+
+.quest-do-btn{
+  background:linear-gradient(135deg,#00ff88,#00d96f);
+  color:#062a15;
+}
+
+.quest-clear-btn{
+  background:#1b1b1b;
+  color:#ff7b7b;
+  border:1px solid rgba(255,123,123,.26);
+}
+
+.quest-empty{
+  padding:26px;
+  text-align:center;
+  color:#9db0a6;
+}
+
+@media (max-width: 980px){
+  .quest-hero{
+    grid-template-columns:1fr;
+  }
+
+  .sea-stats{
+    grid-template-columns:1fr;
+  }
+
+  .quest-hero-right{
+    grid-template-columns:repeat(3,1fr);
+  }
+}
+
+@media (max-width: 700px){
+  .quest-page{
+    padding:14px;
+    padding-bottom:130px;
+  }
+
+  .quest-hero-left h1{
+    font-size:28px;
+  }
+
+  .quest-hero-right{
+    grid-template-columns:1fr;
+  }
+
+  .quest-grid{
+    grid-template-columns:1fr;
+  }
+
+  #searchQuest{
+    min-width:unset;
+    width:100%;
+  }
+
+  .toolbar-left,
+  .toolbar-right{
+    width:100%;
+  }
+
+  .toolbar-left > *,
+  .toolbar-right > *{
+    width:100%;
+  }
+
+  .quest-action-btn{
+    width:100%;
+  }
+}
