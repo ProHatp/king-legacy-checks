@@ -1,3 +1,5 @@
+const RARITIES_BASE = ["common", "uncommon", "rare", "epic", "legendary", "limited", "mythical"];
+
 function renderItems(c_data_items) {
   const saved = JSON.parse(localStorage.getItem("collection") || "[]");
   const awaken_saved = JSON.parse(localStorage.getItem("awakened_fruits") || "[]");
@@ -6,7 +8,7 @@ function renderItems(c_data_items) {
   const enchanted_saved = JSON.parse(localStorage.getItem("enchanted_items") || "[]");
 
   let total = 0, checked = 0;
-  const rarities = ["common", "uncommon", "rare", "legendary", "mythical", "mutations"];
+  const rarities = RARITIES_BASE;
   const counts = {};
 
   rarities.forEach((r) => {
@@ -152,21 +154,21 @@ function renderItems(c_data_items) {
 function updateCounter(c_data_items, counts, total, checked) {
   if (!c_data_items) return;
 
-  const saved = JSON.parse(localStorage.getItem("collection") || "[]");
-  const awaken_saved = JSON.parse(localStorage.getItem("awakened_fruits") || "[]");
+  const saved           = JSON.parse(localStorage.getItem("collection") || "[]");
+  const awaken_saved    = JSON.parse(localStorage.getItem("awakened_fruits") || "[]");
   const permanent_saved = JSON.parse(localStorage.getItem("permanent_fruits") || "[]");
   const enchanted_saved = JSON.parse(localStorage.getItem("enchanted_items") || "[]");
-  const rarities = ["common", "uncommon", "rare", "legendary", "mythical", "mutations"];
+  const rarities = RARITIES_BASE;
 
-  checked = 0;
-  total = 0;
-  counts = {};
+  checked   = 0;
+  total     = 0;
+  counts    = {};
 
   rarities.forEach((r) => {
     const arr = c_data_items[r] || [];
     const collected = arr.filter((x) => saved.includes(x.name)).length;
     counts[r] = { total: arr.length, collected };
-    if(r != "mutations") total += arr.length;
+    total += arr.length;
     checked += collected;
   });
 
@@ -174,7 +176,7 @@ function updateCounter(c_data_items, counts, total, checked) {
   const awaken_done = awakenables.filter(x => awaken_saved.includes(x.name)).length;
 
   // frutas permanentes
-  const permanent_total = rarities.flatMap(r => (r != "mutations") && c_data_items[r] || []).length;
+  const permanent_total = rarities.flatMap(r => c_data_items[r] || []).length;
   const permanent_done = permanent_saved.length;
 
     // Armas e espadas encantas
@@ -184,12 +186,13 @@ function updateCounter(c_data_items, counts, total, checked) {
   const c = document.getElementById("counter");
   c.innerHTML = `
     <strong>${c_data_items.info.text_label}</strong> ${checked}/${total}<br>
-    🟦 Comuns: ${counts.common.collected}/${counts.common.total} ·
+    ⬜ Comuns: ${counts.common.collected}/${counts.common.total} ·
     🟩 Incomuns: ${counts.uncommon.collected}/${counts.uncommon.total} ·
-    🟪 Raros: ${counts.rare.collected}/${counts.rare.total} ·
-    🟨 Lendários: ${counts.legendary.collected}/${counts.legendary.total} ·
-    🟥 Míticos: ${counts.mythical.collected}/${counts.mythical.total}
-    ⬜ Mutações: ${counts.mutations.collected}/${counts.mutations.total}
+    ⬛ Raros: ${counts.rare.collected}/${counts.rare.total} ·
+    🟪 Épicos: ${counts.epic.collected}/${counts.epic.total} ·
+    🟥 Lendários: ${counts.legendary.collected}/${counts.legendary.total} ·
+    🟨 Limitados: ${counts.limited.collected}/${counts.limited.total} ·
+    🟧 Míticos: ${counts.mythical.collected}/${counts.mythical.total}
     ${awakenables.length ? `<br>🌙 Segundos Despertares: ${awaken_done}/${awakenables.length}` : ""}
     ${c_data_items.info.permanent ? `<br>💎 Permanentes: ${permanent_done}/${permanent_total}` : ""}
     ${c_data_items.info.enchanted ? `<br>✨ Encantada: ${enchanted_done}/${enchanted_total}` : ""}
