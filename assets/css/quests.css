@@ -487,3 +487,11 @@
     width:100%;
   }
 }
+
+.quest-exp{
+  margin-top:10px;
+  font-weight:800;
+  font-size:15px;
+  color:#00ff88;
+  text-shadow:0 0 8px rgba(0,255,136,.4);
+}
